@@ -1,0 +1,35 @@
+command for list config
+git config --list
+
+command for adding username
+git config --global user.name "name"
+
+command for adding email
+git config --global user.email"email@gmail.com"
+
+command for initialising git repository
+git init
+
+command for listing all untracked files
+git status
+
+command for adding all untracked files to staging area
+git add -A
+
+command for adding all staged files to local repository
+git commit -m "commit message"
+command for adding remote repository
+>git remote add name remote-path
+
+command for listing remote
+>git remote-v
+
+command for adding changed in local repository to remote repository
+git push -u remote-name branch-name
+git push -u luminar master
+
+flags
+
+A => staged
+u => untracked
+M => Modified
